@@ -1,4 +1,4 @@
-# Update python dependencies
+# How to update python dependencies
 
 ```
 $ cd /path/to/build-server-ansible
