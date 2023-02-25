@@ -2,7 +2,7 @@
 
 ```
 $ cd /path/to/build-server-ansible
-$ docker run --volume ${PWD}:/opt/ansible --entrypoint /bin/bash -ti tsutomu/tsuna-ansible-runner
+$ docker run --rm --volume ${PWD}:/opt/ansible --entrypoint /bin/bash -ti tsutomu/tsuna-ansible-runner
 docker # cd /opt/ansible
 docker # rm -rf ./venv
 docker # python -m venv venv/
