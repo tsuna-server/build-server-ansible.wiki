@@ -14,7 +14,7 @@ This Ansible scenario supports these constructions below.
 
 ## The way that the nodes have some responsibilities to store any data effectively
 
-# For editors
+# Editors for this Wiki
 
 ```
 $ git clone https://github.com/tsuna-server/build-server-ansible.wiki.git
